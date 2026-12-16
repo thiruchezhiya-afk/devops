@@ -1,4 +1,4 @@
-name:thirudevops 
+name: thirudevops
 
 on: [push, workflow_dispatch]
 
