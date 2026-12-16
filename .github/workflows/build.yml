@@ -19,7 +19,7 @@ jobs:
 
     
 
-      - name: Build the Docker devop
+      - name: Build the Docker devops
         run: docker build -t knowledge-tracker .
 
       - name: Start the app and check it
