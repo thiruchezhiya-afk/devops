@@ -7,8 +7,8 @@ ENV PYTHONUNBUFFERED=1 PORT=8080
 
 # 3. Make a folder for the app and install what it needs
 WORKDIR /app
-COPY requirements-dev.txt.
-RUN pip install --no-cache-dir -r requirements.txt
+COPY requirements-dev.txt .
+RUN pip install --no-cache-dir -r requirements-dev.txt
 
 # 4. Copy the app into the box
 COPY . .
