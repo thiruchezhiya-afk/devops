@@ -14,7 +14,7 @@ RUN pip install --no-cache-dir -r requirements-dev.txt
 COPY . .
 
 # 5. Do not run as the all-powerful root user
-RUN useradd --create-home appuse
+RUN useradd --create-home appuser
 USER appuser
 
 # 6. Start the web server on the port Cloud Run gives us
