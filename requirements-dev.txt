@@ -1,3 +1,5 @@
 ruff>=0.1
 pyrefly>=0.1
 djade>=0.1
+gunicorn>=23,<24
+whitenoise>=6.9,<7
