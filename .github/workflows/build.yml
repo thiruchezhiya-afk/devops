@@ -1,10 +1,7 @@
 name: thirudevops
 
 on: [push, workflow_dispatch]
-
-# The address of our image on the shelf. run_number gives every image its own versionn
-env:
-  IMAGE: asia-south1-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/devops/django-app:v${{ github.run_number }}
+  IMAGE: asia-south1-docker.pkg.dev/studied-bounty-518511-h2/devops/django-app:v${{ github.run_number }}
 
 jobs:
   build:
