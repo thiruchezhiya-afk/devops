@@ -49,7 +49,7 @@ jobs:
         id: deploy
         uses: google-github-actions/deploy-cloudrun@v3
         with:
-          service: django-app
+          service: devops
           region: asia-south1
           image: ${{ env.IMAGE }}
           # One copy only, because the SQLite database lives inside the container
