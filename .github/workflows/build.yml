@@ -1,6 +1,7 @@
 name: thirudevops
 
 on: [push, workflow_dispatch]
+env:
   IMAGE: asia-south1-docker.pkg.dev/studied-bounty-518511-h2/devops/django-app:v${{ github.run_number }}
 
 jobs:
